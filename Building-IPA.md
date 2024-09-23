@@ -27,5 +27,5 @@ After building SCInsta, you can install the tweaked IPA file like any other side
 
 ---
 
-## Doesn't work?
+# Doesn't work?
 Feel free to share your problem in the [discussions forum](https://github.com/SoCuul/SCInsta/discussions) to get help from the community
