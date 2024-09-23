@@ -17,5 +17,15 @@
 
 <img width="1432" alt="GitHub Actions page" src="https://github.com/user-attachments/assets/e05f057c-4d00-4463-97ca-d98850792d7a">
 
+# Install
+After building SCInsta, you can install the tweaked IPA file like any other sideloaded iOS app. If you have not done this before, here are some suggestions to get started.
+
+- [AltStore](https://altstore.io/#Downloads) (Free, No notifications*) *Notifications require $99/year Apple Developer Program
+- [Sideloadly](https://sideloadly.io/#download) (Free, No notifications*) *Notifications require $99/year Apple Developer Program
+- [Signulous](https://www.signulous.com/register) ($19.99/year, Receives notifications)
+- [UDID Registrations](https://www.udidregistrations.com/buy) ($9.99/year, Receives notifications)
+
+---
+
 ## Doesn't work?
 Feel free to share your problem in the [discussions forum](https://github.com/SoCuul/SCInsta/discussions) to get help from the community
