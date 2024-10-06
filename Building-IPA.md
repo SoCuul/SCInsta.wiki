@@ -17,6 +17,19 @@
 
 <img width="1432" alt="GitHub Actions page" src="https://github.com/user-attachments/assets/e05f057c-4d00-4463-97ca-d98850792d7a">
 
+# Troubleshooting
+If the building fails, and you receive this error:
+
+> Creating the IPA file...<br>
+> [\*] extracting ipa..<br>
+> [\!] not a zip/ipa file<br>
+> [\*] deleting temporary directory..<br>
+> Error: Process completed with exit code 1.<br>
+
+it means that your download link is incorrect.
+
+To check if the problem is with your download link, open it in your browser and the ipa should immediately download to your computer without showing any site/page.
+
 # Install
 After building SCInsta, you can install the tweaked IPA file like any other sideloaded iOS app. If you have not done this before, here are some suggestions to get started.
 
