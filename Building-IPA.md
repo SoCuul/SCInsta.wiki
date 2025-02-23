@@ -18,6 +18,8 @@
 <img width="1432" alt="GitHub Actions page" src="https://github.com/user-attachments/assets/e05f057c-4d00-4463-97ca-d98850792d7a">
 
 # Troubleshooting
+
+## Case 1
 If the building fails, and you receive this error:
 
 > Creating the IPA file...<br>
@@ -29,6 +31,16 @@ If the building fails, and you receive this error:
 it means that your download link is incorrect.
 
 To check if the problem is with your download link, open it in your browser and the ipa should immediately download to your computer without showing any site/page.
+
+## Case 2
+If the building fails, and you receive this error:
+
+> Cache not found for keys: iPhoneOS14.5.sdk, iPhoneOS14.5.sdk
+
+it means the ipa file you provided is invalid.
+
+Make sure the ipa file is not inside a zip file, and is a valid decrypted ipa.\
+If your ipa file keeps resulting in this error, try another decrypted ipa from a different source.
 
 # Install
 After building SCInsta, you can install the tweaked IPA file like any other sideloaded iOS app. If you have not done this before, here are some suggestions to get started.
