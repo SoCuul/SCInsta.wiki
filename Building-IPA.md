@@ -41,7 +41,11 @@ If the building fails, and you receive this error:
 
 it means the ipa file you provided is invalid.
 
-Make sure the ipa file is not inside a zip file, and is a valid decrypted ipa.\
+Make sure the ipa file is not inside a zip file, and has `.ipa` at the end of the file name
+
+Additionally, to check if you have a decrypted ipa file, unzip it and check if it contains a file named `iTunesMetadata.plist`\
+If this file exists, you have an **encrypted** ipa file which will not work with SCInsta, and you will need to find a decrypted ipa to continue.
+
 If your ipa file keeps resulting in this error, try another decrypted ipa from a different source.
 
 # Install
