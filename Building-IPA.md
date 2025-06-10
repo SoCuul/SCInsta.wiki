@@ -30,7 +30,9 @@ If the building fails, and you receive this error:
 
 it means that your download link is incorrect.
 
-To check if the problem is with your download link, open it in your browser and the ipa should immediately download to your computer without showing any site/page.
+To know if you have a direct link, paste it into your browser and click enter. If the `.ipa` file starts downloading immediately, you have a direct link.\
+Otherwise, please try one of the other file direct link methods listed [above](https://github.com/SoCuul/SCInsta/wiki/Building-IPA#steps).
+
 
 ## Case 2
 If the building fails, and you receive this error:
