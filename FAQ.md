@@ -1,9 +1,5 @@
 # Frequently Asked Questions
 
-> [!TIP]
-> If none of these provide an answer to your question, you can get additional help from the community on the [SCInsta discussions page](https://github.com/SoCuul/SCInsta/discussions/new?category=support).\
-> Please only file a bug report if something does not work as intended.
-
 ## How do I modify SCInsta's settings?
 Check out the [Modify Settings](https://github.com/SoCuul/SCInsta/wiki/Modify-Settings) page
 
@@ -34,3 +30,9 @@ Without using a supported installation method, notifications will not be availab
 
 ## Clicking Instagram from the iOS share menu says not logged in
 This is a limitation imposed by sideloaded iOS apps. The only way to resolve this is to use TrollStore or Jailbroken methods to install SCInsta.
+
+---
+
+> [!TIP]
+> If none of these provide an answer to your question, you can get additional help from the community on the [SCInsta discussions page](https://github.com/SoCuul/SCInsta/discussions/new?category=support).\
+> Please only file a bug report if something does not work as intended.
