@@ -51,8 +51,8 @@ If your ipa file keeps resulting in this error, try another decrypted ipa from a
 # Install
 After building SCInsta, you can install the tweaked IPA file like any other sideloaded iOS app. If you have not done this before, here are some suggestions to get started.
 
-- [AltStore](https://altstore.io/#Downloads) (Free, No notifications*) *Notifications require $99/year Apple Developer Program
 - [Sideloadly](https://sideloadly.io/#download) (Free, No notifications*) *Notifications require $99/year Apple Developer Program
+- [AltStore](https://altstore.io/#Downloads) (Requires $99/year Apple Developer Program to install without errors, Receives notifications)
 - [Signulous](https://www.signulous.com/register) ($19.99/year, Receives notifications)
 - [UDID Registrations](https://www.udidregistrations.com/buy) ($9.99/year, Receives notifications)
 
