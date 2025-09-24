@@ -16,7 +16,7 @@ Please check the [Troubleshooting section](https://github.com/SoCuul/SCInsta/wik
 
 
 ## Install Error: Failed to set app extension placeholders for com.burbn.instagram...
-If you are using an installation method such as AltStore, SideStore or Sideloadly, try deleting the `Extensions` folder inside the `.ipa` zip file with a tool such as [7-Zip](https://www.7-zip.org/).
+If you are using an installation method such as AltStore or SideStore, use [Sideloadly](https://sideloadly.io/)'s "remove app extensions" feature to modify the ipa, then try installing this newly modified ipa.
 
 This can also sometimes be fixed by switching to a different version of the Instagram ipa
 
