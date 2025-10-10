@@ -6,7 +6,7 @@
 
 # Steps
 1. [Fork this repository](https://github.com/SoCuul/SCInsta/fork)
-2. Upload your decrypted IPA file to a cloud storage service, and get a direct download link to the file. Make sure the file is set to viewable by anyone with the link. Examples are provided for [Dropbox](https://help.dropbox.com/share/force-download) and [Google Drive](https://sites.google.com/site/gdocs2direct/).
+2. Upload your decrypted IPA file to a cloud storage service, and get a direct download link to the file. Make sure the file is set to viewable by anyone with the link. You can use [Litterbox](https://litterbox.catbox.moe/) (easiest), as well as [Dropbox](https://help.dropbox.com/share/force-download) and [Google Drive](https://sites.google.com/site/gdocs2direct/).
 3. In your forked repository:
    - Go to the `Actions` tab
    - Select the `Build and Package SCInsta` workflow on the left sidebar
