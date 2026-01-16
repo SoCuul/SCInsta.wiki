@@ -28,3 +28,6 @@ AI chatbots in direct messages
 
 ## NUX
 New-user experience (onboarding)
+
+## Armadillo/Instamadillo
+End-to-end encrypted messaging
