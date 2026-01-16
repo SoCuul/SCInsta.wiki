@@ -36,3 +36,6 @@ New-user experience (onboarding)
 
 ## Armadillo/Instamadillo
 End-to-end encrypted messaging
+
+## Cannes (unsure)
+Appears to be the teen mode for accounts that allows for [alternate app icons](https://techcrunch.com/2025/10/22/instagram-rolls-out-custom-icons-but-only-for-teens/)
