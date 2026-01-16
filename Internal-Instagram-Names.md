@@ -21,7 +21,12 @@ Disappearing direct messages
 Discover accounts section
 
 ## Bloks
-[Internal framework used to build server-rendered native UIs](https://news.ycombinator.com/item?id=33536599)
+Internal framework used to build server-rendered native UIs, by "driving UI from Hack with XHP"
+
+References:
+- https://news.ycombinator.com/item?id=33536599
+- https://blog.vjeux.com/2024/project/12-years-at-meta.html
+- https://github.com/novitae/igbloks
 
 ## Direct agents
 AI chatbots in direct messages
