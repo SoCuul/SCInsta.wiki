@@ -38,4 +38,4 @@ New-user experience (onboarding)
 End-to-end encrypted messaging
 
 ## Cannes (unsure)
-Appears to be the teen mode for accounts that allows for [alternate app icons](https://techcrunch.com/2025/10/22/instagram-rolls-out-custom-icons-but-only-for-teens/)
+Appears to be the teen mode for accounts, also being the prerequisite for using [alternate app icons](https://techcrunch.com/2025/10/22/instagram-rolls-out-custom-icons-but-only-for-teens/)
