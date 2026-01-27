@@ -51,8 +51,14 @@ If your ipa file keeps resulting in this error, try another decrypted ipa from a
 # Install
 After building SCInsta, you can install the tweaked IPA file like any other sideloaded iOS app. If you have not done this before, here are some suggestions to get started.
 
-- [Sideloadly](https://sideloadly.io/#download) (Free, No notifications*) *Notifications require $99/year Apple Developer Program
-- [AltStore](https://altstore.io/#Downloads) (Requires $99/year Apple Developer Program to install without errors, Receives notifications)
+> [!CAUTION]
+> In the past, it was recommended to use a paid apple developer account ($99/y) if possible to receive notifications.\
+> However, this is **no longer recommended**, as [Apple is banning developer accounts](https://x.com/alfiecg_dev/status/2014339472402399512?s=20) who install apps matching the bundle id as an app store app (which is required to get notifications).
+>
+> If you use a unique bundle id (such as com.\<yourname\>.scinsta) instead, you will not receive notifications, but should not be affected by any banwaves by Apple. 
+
+- [Sideloadly](https://sideloadly.io/#download) (Free)
+- [AltStore](https://altstore.io/#Downloads) (Free)
 - [Signulous](https://www.signulous.com/register) ($19.99/year, Receives notifications)
 - [UDID Registrations](https://www.udidregistrations.com/buy) ($9.99/year, Receives notifications)
 
