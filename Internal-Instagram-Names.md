@@ -46,5 +46,8 @@ The "modern" UI design system present in some parts of the app (context menus ma
 ## Homecoming
 Home/reels feed layout redesign currently in A/B testing
 
+## Quicksnap
+Instagram "[Instants](https://www.russh.com/instagram-instants-feature-explained/?fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQPMTI0MDI0NTc0Mjg3NDE0AAGnoDfWeir0MvPOaiOQPbtJZIu3ARsrJIK6kBNeXwJ8j_cAhP4FdO1GWfphHjM_aem_3SeyVr1UAEA9BoXIWTcHFg)"
+
 ## Cannes (unsure)
 Appears to be the teen mode for accounts, also being the prerequisite for using [alternate app icons](https://techcrunch.com/2025/10/22/instagram-rolls-out-custom-icons-but-only-for-teens/)
