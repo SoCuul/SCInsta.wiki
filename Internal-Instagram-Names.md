@@ -40,5 +40,8 @@ End-to-end encrypted messaging
 ## Carrera
 Instagram's tuneable "Your Algorithm" feature
 
+## Prism
+The "modern" UI design system present in some parts of the app (context menus mainly)
+
 ## Cannes (unsure)
 Appears to be the teen mode for accounts, also being the prerequisite for using [alternate app icons](https://techcrunch.com/2025/10/22/instagram-rolls-out-custom-icons-but-only-for-teens/)
