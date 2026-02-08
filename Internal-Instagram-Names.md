@@ -57,3 +57,6 @@ Shake to submit bug report
 
 ## Cannes (unsure)
 Appears to be the teen mode for accounts, also being the prerequisite for using [alternate app icons](https://techcrunch.com/2025/10/22/instagram-rolls-out-custom-icons-but-only-for-teens/)
+
+## Kirby (unsure)
+Personalized AI chats
