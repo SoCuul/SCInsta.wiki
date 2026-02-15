@@ -60,3 +60,6 @@ Appears to be the teen mode for accounts, also being the prerequisite for using 
 
 ## Kirby (unsure)
 Personalized AI chats
+
+## IGDS (unsure)
+Instagram Design System
