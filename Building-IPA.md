@@ -2,7 +2,7 @@
 
 # Requirements
 - A GitHub account
-- A decrypted Instagram IPA (you must get this yourself)
+- A decrypted Instagram IPA (you must [get this yourself](https://archive.org/search?query=+Instagram+Decrypted+IPA))
 
 # Steps
 1. [Fork this repository](https://github.com/SoCuul/SCInsta/fork)
