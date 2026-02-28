@@ -40,9 +40,6 @@ End-to-end encrypted messaging
 ## Carrera
 Instagram's tuneable "Your Algorithm" feature
 
-## Prism
-The "modern" UI design system present in some parts of the app (context menus mainly)
-
 ## Homecoming
 Home/reels feed layout redesign currently in A/B testing
 
@@ -61,5 +58,10 @@ Appears to be the teen mode for accounts, also being the prerequisite for using 
 ## Kirby (unsure)
 Personalized AI chats
 
-## IGDS (unsure)
-Instagram Design System
+---
+
+## IGDS
+Instagram Design System: The custom UI toolkit that powers the Instagram app (buttons, toasts, alerts, menus, etc.)
+
+## Prism
+The "modern" translucent theme present in some areas of the app (such as menus & alerts) 
